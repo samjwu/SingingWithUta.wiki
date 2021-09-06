@@ -1,4 +1,4 @@
-# Welcome to the Singing With Uta wiki!
+# Welcome!
 
 Singing With Uta is a modified version (AKA mod) of the game [Friday Night Funkin'](https://fridaynightfunkin.fandom.com/wiki/Friday_Night_Funkin%27)
 
